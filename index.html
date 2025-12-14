@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Harbor Homes | Real Estate</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <span class="brand-mark">HH</span>
+      <span class="brand-name">Harbor Homes</span>
+    </div>
+    <nav class="nav">
+      <button class="nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html#hero">Home</a></li>
+        <li><a href="listings.html">Listings</a></li>
+        <li><a href="#featured">Featured</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="#neighborhoods">Neighborhoods</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <a class="cta" href="#contact">Schedule a tour</a>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">Waterfront Specialists</p>
+        <h1>Find the space where life feels effortless.</h1>
+        <p class="lede">Curated coastal homes, modern condos, and warm neighborhood retreats—matched to the way you live.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#featured">Explore listings</a>
+          <a class="btn ghost" href="#neighborhoods">View areas</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>250+</strong><span>Homes sold</span></div>
+          <div><strong>18 yrs</strong><span>Local expertise</span></div>
+          <div><strong>4.9 ★</strong><span>Client rating</span></div>
+        </div>
+      </div>
+      <div class="hero-image">
+        <div class="glass-card">
+          <p>New listing</p>
+          <h3>Bayview Residence</h3>
+          <p>$1.25M • 3 bed • 2.5 bath</p>
+          <p>Move-in ready with private dock access.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="featured" class="section featured">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Featured Listings</p>
+          <h2>Handpicked homes you can tour this week.</h2>
+        </div>
+        <div class="filters">
+          <label>
+            Sort by
+            <select id="sortSelect">
+              <option value="priceLow">Price: Low to High</option>
+              <option value="priceHigh">Price: High to Low</option>
+              <option value="newest">Newest</option>
+            </select>
+          </label>
+        </div>
+      </div>
+      <div id="listingGrid" class="grid"></div>
+    </section>
+
+    <section id="neighborhoods" class="section neighborhoods">
+      <div class="section-head">
+        <p class="eyebrow">Neighborhoods</p>
+        <h2>Live where every day has a view.</h2>
+        <p class="lede">From quiet cul-de-sacs to lively marinas, we guide you through the pros and perks of each area.</p>
+      </div>
+      <div class="grid neighborhoods-grid">
+        <article class="card">
+          <h3>Harbor Point</h3>
+          <p>Luxury estates, yacht clubs, and sunset boardwalks with fine dining.</p>
+          <span class="pill">Avg. $1.4M</span>
+        </article>
+        <article class="card">
+          <h3>Maple Cove</h3>
+          <p>Tree-lined streets, top-rated schools, and community farmers markets.</p>
+          <span class="pill">Avg. $850k</span>
+        </article>
+        <article class="card">
+          <h3>Seabrook</h3>
+          <p>Modern condos with beach access, cafes, and weekend art walks.</p>
+          <span class="pill">Avg. $620k</span>
+        </article>
+        <article class="card">
+          <h3>Riverbend</h3>
+          <p>Spacious lots, hiking trails, and family-friendly parks along the river.</p>
+          <span class="pill">Avg. $710k</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="section cta-block">
+      <div class="cta-inner">
+        <div>
+          <p class="eyebrow">Concierge Service</p>
+          <h2>Get a custom list matched to your lifestyle.</h2>
+          <p class="lede">Tell us your must-haves, budget, and timing. We will curate options and schedule private tours for you.</p>
+        </div>
+        <a class="btn primary" href="#contact">Start with a call</a>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div>
+        <p class="eyebrow">Contact</p>
+        <h2>Let’s talk about your next move.</h2>
+        <p class="lede">We respond within one business day.</p>
+      </div>
+      <form class="contact-form" id="contactForm">
+        <div class="input-group">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" required>
+        </div>
+        <div class="input-group">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required>
+        </div>
+        <div class="input-group">
+          <label for="message">What are you looking for?</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
+        </div>
+        <button class="btn primary" type="submit">Send message</button>
+        <p class="form-note" id="formNote" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="brand">
+      <span class="brand-mark">HH</span>
+      <span class="brand-name">Harbor Homes</span>
+    </div>
+    <div class="footer-grid">
+      <div>
+        <p>203 Bay Street, Suite 400</p>
+        <p>Mon–Fri, 9am–6pm</p>
+      </div>
+      <div>
+        <p><a href="tel:+12345551010">(123) 555-1010</a></p>
+        <p><a href="mailto:hello@harborhomes.com">hello@harborhomes.com</a></p>
+      </div>
+      <div class="social">
+        <a href="#">Instagram</a>
+        <a href="#">LinkedIn</a>
+        <a href="#">YouTube</a>
+      </div>
+    </div>
+    <p class="footnote">© 2025 Harbor Homes. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+

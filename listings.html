@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Listings | Harbor Homes</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <span class="brand-mark">HH</span>
+      <span class="brand-name">Harbor Homes</span>
+    </div>
+    <nav class="nav">
+      <button class="nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="listings.html">Listings</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <a class="cta" href="index.html#contact">Schedule a tour</a>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <p class="eyebrow">Active inventory</p>
+      <h1>Explore homes on the market right now.</h1>
+      <p class="lede">Filter by price, sort by status, and book a private tour in minutes. Every listing includes high-res media and neighborhood insights.</p>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Listings</p>
+          <h2>Curated for coastal living.</h2>
+        </div>
+        <div class="filters">
+          <label>
+            Sort by
+            <select id="sortSelect">
+              <option value="priceLow">Price: Low to High</option>
+              <option value="priceHigh">Price: High to Low</option>
+              <option value="newest">Newest</option>
+            </select>
+          </label>
+        </div>
+      </div>
+      <div id="listingGrid" class="grid"></div>
+    </section>
+
+    <section class="section two-col">
+      <div class="card">
+        <p class="eyebrow">Buying support</p>
+        <h3>Private tours, fast offers, clear communication.</h3>
+        <p>We streamline scheduling, disclosures, inspections, and offer strategy. Expect transparent timelines and status updates in your inbox at every milestone.</p>
+      </div>
+      <div class="card">
+        <p class="eyebrow">Seller services</p>
+        <h3>Listing prep that maximizes return.</h3>
+        <p>Staging, light renovations, aerial media, and targeted digital ads help your home stand out. We coordinate everything, then negotiate to protect your bottom line.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="brand">
+      <span class="brand-mark">HH</span>
+      <span class="brand-name">Harbor Homes</span>
+    </div>
+    <div class="footer-grid">
+      <div>
+        <p>203 Bay Street, Suite 400</p>
+        <p>Mon–Fri, 9am–6pm</p>
+      </div>
+      <div>
+        <p><a href="tel:+12345551010">(123) 555-1010</a></p>
+        <p><a href="mailto:hello@harborhomes.com">hello@harborhomes.com</a></p>
+      </div>
+      <div class="social">
+        <a href="#">Instagram</a>
+        <a href="#">LinkedIn</a>
+        <a href="#">YouTube</a>
+      </div>
+    </div>
+    <p class="footnote">© 2025 Harbor Homes. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
